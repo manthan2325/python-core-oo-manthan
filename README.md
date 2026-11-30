@@ -15,3 +15,11 @@ BridgeLabz training program. Assignments are taken from Google Classroom (GCR).
  - Created two list - Waiting and Served
  - Performed the Operations
  - Mentioned the operation for each if condition performed
+
+### Problem 02- Delivery Route System
+
+- Solved the Delivery Route Question where I did the following tasks:
+ - Created coordinates list and found the start and end pos using index
+ - stored latitudes in the list
+ - stored longitudes in the list
+ - found the min and max latitude and longitudes.
