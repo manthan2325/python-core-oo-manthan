@@ -16,3 +16,9 @@ BridgeLabz training program. Assignments are taken from Google Classroom (GCR).
  - Iterated through the list and found whose stock is greater than 0
  - printed those products.
 
+### Problem 02- Department Wise Salary
+
+- Used a dict Comprehension to store the employee details
+- traversed through the dictionary and found those names whose dept was Engineering
+- Incremented their salary by 10 percent.
+
