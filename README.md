@@ -26,3 +26,13 @@ BridgeLabz training program. Assignments are taken from Google Classroom (GCR).
 - Used `if-elif-else` conditions to classify patients as Underweight, Normal, Overweight, or Obese.
 - Used `round()` to round the BMI value to 2 decimal places.
 - Used a tuple to return multiple values (BMI and category) from a single function.
+
+### Problem 4.3 - Flexible Notification Dispatch System
+
+- Used a function with positional arguments to accept the notification channel and message.
+- Used `*args` to accept multiple recipients dynamically.
+- Used default arguments to set the notification priority to `'normal'`.
+- Used `**kwargs` to accept additional metadata such as region and ticket ID.
+- Used a `for` loop to create a separate dispatch record for each recipient.
+- Used dictionary operations to copy metadata into every dispatch record.
+- Used a list to store and return all notification dispatch records.
