@@ -9,23 +9,11 @@ BridgeLabz training program. Assignments are taken from Google Classroom (GCR).
 
 ## Daily Task Update
 
-### Day 02 - 28 Nov 2026
-**What I have done**
-- Completed the Topic 1 Questions
-- Python Syntax, Dynamic Typing and Type Hints are all Completed.
+### Problem 4.1 - Forex Currency Converter
 
-**What I will do**
-- Start working on List, Tuple, Dict and Set
-
-**Issues faced**
-- I was facing issue in intermediatory and Hard Problems.
-
-### Day 01 - 27 Nov 2026
-**What I have done**
-- Revised the Python concepts For-Loop, While-Loop Conditional Statements and other syntax.
-
-**What I will do**
-- Start working on Problem set provided.
-
-**Issues faced**
-- I was mainly getting confused with syntax for python code.
+- Used a function with default arguments to perform currency conversion.
+- Used a nested dictionary to store currency exchange rates.
+- Used dictionary keys to retrieve the appropriate conversion rate based on the source and target currencies.
+- Used keyword-only arguments (*) to make the service fee an optional named parameter.
+  Calculated the converted amount and deducted the optional service fee.
+- Used round() to round the final converted amount to 2 decimal places
