@@ -36,3 +36,16 @@ BridgeLabz training program. Assignments are taken from Google Classroom (GCR).
 - Used a `for` loop to create a separate dispatch record for each recipient.
 - Used dictionary operations to copy metadata into every dispatch record.
 - Used a list to store and return all notification dispatch records.
+
+### Problem 4.4 - Dynamic Discount Rule Engine
+
+- Created rule factory functions `percent_off()`, `flat_off()`, and `min_price()` to generate different discount rules.
+- Used inner functions to perform percentage discounts, flat discounts, and minimum price validation.
+- Used `return` to return inner functions from the outer functions.
+- Used closures to remember values from outer functions even after the outer functions finish execution.
+- Used first-class functions to store discount functions in a list and pass them as arguments.
+- Used a `for` loop to apply discount rules sequentially to the product price.
+- Used a function pipeline to calculate the final discounted price without writing separate conditions for every campaign.
+
+**Industry Skill Learned:** First-class functions, closures, and function pipelines for building flexible and reusable discount systems.
+
