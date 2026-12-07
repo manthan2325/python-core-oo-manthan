@@ -9,14 +9,14 @@ BridgeLabz training program. Assignments are taken from Google Classroom (GCR).
 
 ## Task Update
 
-### Problem 01- Signup Form Validator Module
+### Problem T05-P01- Signup Form Validator Module
 
 - Creating reusable Python modules
 - Importing functions from another module
 - Code reuse across applications
 - Input validation
 
-### Problem 02 - Unit Conversion Module
+### Problem T05-P02 - Unit Conversion Module
 
 - Created a Python package named `logistics` containing the `units.py` module.
 - Defined conversion constants for kilometers to miles and kilograms to pounds.
@@ -38,3 +38,13 @@ BridgeLabz training program. Assignments are taken from Google Classroom (GCR).
 - Used a for loop to calculate the total price of multiple products.
 - Tested direct module imports and top-level package imports using Python command-line execution.
 
+### Problem T05-P04 - Dynamic Payment Provider Loading
+
+- Created separate modules for Razorpay and Stripe inside the payments/providers package.
+- Implemented a common charge() function in each provider module to process payments.
+- Used importlib.import_module() to dynamically load payment providers based on the configuration value.
+- Created get_provider() to select and return the required payment provider module.
+- Used a list to maintain the names of supported payment providers.
+- Created a custom ProviderNotFoundError exception to handle unsupported provider names.
+- Used join() to display all available providers in the error message.
+- Avoided importing all payment provider modules at application startup.
