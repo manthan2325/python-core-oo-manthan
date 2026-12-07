@@ -7,25 +7,14 @@ BridgeLabz training program. Assignments are taken from Google Classroom (GCR).
 - `main` : this README with daily task updates
 - `feature/*`: topic-wise branches containing the solutions
 
-## Daily Task Update
+## Task Update
 
-### Day 02 - 28 Nov 2026
-**What I have done**
-- Completed the Topic 1 Questions
-- Python Syntax, Dynamic Typing and Type Hints are all Completed.
+### Problem T07-P01 - Bank Account Management
 
-**What I will do**
-- Start working on List, Tuple, Dict and Set
-
-**Issues faced**
-- I was facing issue in intermediatory and Hard Problems.
-
-### Day 01 - 27 Nov 2026
-**What I have done**
-- Revised the Python concepts For-Loop, While-Loop Conditional Statements and other syntax.
-
-**What I will do**
-- Start working on Problem set provided.
-
-**Issues faced**
-- I was mainly getting confused with syntax for python code.
+- Created an `Account` class to manage bank account details.
+- Used `__init__()` to initialize the account owner and balance.
+- Implemented `deposit(amount)` to add money to the account.
+- Implemented `withdraw(amount)` to withdraw money from the account.
+- Added validation to reject zero and negative amounts.
+- Used `ValueError` when the withdrawal amount exceeds the available balance.
+- Updated the account balance after successful deposits and withdrawals.
