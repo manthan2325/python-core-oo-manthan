@@ -9,7 +9,7 @@ BridgeLabz training program. Assignments are taken from Google Classroom (GCR).
 
 ## Task Update
 
-### Problem T07-P01 - Bank Account Management
+### Problem 7.1 - Bank Account Management
 
 - Created an `Account` class to manage bank account details.
 - Used `__init__()` to initialize the account owner and balance.
@@ -18,3 +18,12 @@ BridgeLabz training program. Assignments are taken from Google Classroom (GCR).
 - Added validation to reject zero and negative amounts.
 - Used `ValueError` when the withdrawal amount exceeds the available balance.
 - Updated the account balance after successful deposits and withdrawals.
+
+### Problem 7.2 - Employee Directory Record
+
+- Created an `Employee` class to store employee ID, name, department, and salary.
+- Used `__init__()` to initialize employee details.
+- Implemented `__str__()` to display employee information in a simple, human-readable format.
+- Implemented `__repr__()` to display all employee attributes in a detailed format.
+- Used `print()` to demonstrate the human-readable representation.
+- Used `repr()` to demonstrate the developer-friendly representation.
