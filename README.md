@@ -48,3 +48,14 @@ BridgeLabz training program. Assignments are taken from Google Classroom (GCR).
 - Created a custom ProviderNotFoundError exception to handle unsupported provider names.
 - Used join() to display all available providers in the error message.
 - Avoided importing all payment provider modules at application startup.
+
+### Problem T05-P05 - Circular Import Resolution
+
+- Created two interdependent modules, `accounts.py` and `transactions.py`, to reproduce a circular import error.
+- Observed how partially initialized modules cause `ImportError` when two modules import each other.
+- Implemented Fix A by extracting shared `Account` and `Transaction` classes into a separate `types.py` module.
+- Implemented Fix B using `typing.TYPE_CHECKING` and string annotations to avoid runtime imports used only for type hints.
+- Used `TYPE_CHECKING` to allow static type checkers to resolve type dependencies without executing circular imports.
+- Tested both solutions by importing the modules independently.
+- Used mypy to verify static type correctness.
+- Preferred the shared types approach because it creates a clearer dependency structure when multiple modules use the same data models.
