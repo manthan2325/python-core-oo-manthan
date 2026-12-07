@@ -49,3 +49,16 @@ BridgeLabz training program. Assignments are taken from Google Classroom (GCR).
 
 **Industry Skill Learned:** First-class functions, closures, and function pipelines for building flexible and reusable discount systems.
 
+### Problem 4.5 - Retry and TTL Cache Decorators
+
+- Used decorators to add retry and caching functionality to an exchange-rate API function.
+- Used closures to create reusable decorator functions with configurable parameters.
+- Used `functools.wraps` to preserve the original function's metadata.
+- Implemented `@retry(times=3)` to retry API calls when transient failures occur.
+- Implemented `@ttl_cache(seconds=60)` to cache successful API responses for 60 seconds.
+- Used a dictionary to store function arguments, successful results, and cache timestamps.
+- Injected clock and sleep functions to make retry and cache behavior testable without real waiting.
+- Used a counter to track the actual number of calls made to the underlying API.
+- Applied decorators together to avoid repeated paid API calls and handle temporary failures.
+
+**Industry Skill Learned:** Using closures, decorators, caching, retries, and dependency injection to build reliable and efficient API integrations.
