@@ -7,25 +7,15 @@ BridgeLabz training program. Assignments are taken from Google Classroom (GCR).
 - `main` : this README with daily task updates
 - `feature/*`: topic-wise branches containing the solutions
 
-## Daily Task Update
+## Task Update
 
-### Day 02 - 28 Nov 2026
-**What I have done**
-- Completed the Topic 1 Questions
-- Python Syntax, Dynamic Typing and Type Hints are all Completed.
+### Problem 8.1 - Vehicle Rental System - Inheritance and Method Overriding
 
-**What I will do**
-- Start working on List, Tuple, Dict and Set
-
-**Issues faced**
-- I was facing issue in intermediatory and Hard Problems.
-
-### Day 01 - 27 Nov 2026
-**What I have done**
-- Revised the Python concepts For-Loop, While-Loop Conditional Statements and other syntax.
-
-**What I will do**
-- Start working on Problem set provided.
-
-**Issues faced**
-- I was mainly getting confused with syntax for python code.
+- Created a base `Vehicle` class to store vehicle names and daily rental rates.
+- Implemented `rent_cost()` to calculate the basic rental amount.
+- Created `Car` and `Bike` subclasses that inherit from the `Vehicle` class.
+- Used `super()` to initialize parent class attributes and reuse parent methods.
+- Set the car rental rate to ₹2,000 per day and bike rental rate to ₹500 per day.
+- Added mandatory insurance of ₹300 per day for cars.
+- Overrode `rent_cost()` in the `Car` class to include insurance charges.
+- Reused the inherited `rent_cost()` method in the `Bike` class without additional charges.
