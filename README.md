@@ -42,3 +42,15 @@ BridgeLabz training program. Assignments are taken from Google Classroom (GCR).
 - Implemented soft deletion by marking records as deleted instead of permanently removing them.
 - Used `Invoice.__mro__` to inspect the Method Resolution Order.
 - Maintained an execution log to track the order in which each save operation runs.
+
+### Problem 8.4 - Alert System Using Inheritance vs Composition
+
+- Implemented an alert system using inheritance with separate classes for different channel and priority combinations.
+- Created alert classes for Email, SMS, and Slack with Normal and Urgent priorities.
+- Demonstrated class explosion when combining multiple channels and priority levels through inheritance.
+- Refactored the system using composition by creating separate channel and priority objects.
+- Implemented a common `Alert` class that accepts channel and priority objects independently.
+- Used `send()` to generate alert messages based on the selected channel and priority.
+- Created shared test cases to verify that both implementations produce identical outputs.
+- Compared inheritance and composition to understand their flexibility, reusability, and maintainability.
+
