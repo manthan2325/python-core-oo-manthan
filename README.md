@@ -27,3 +27,26 @@ BridgeLabz training program. Assignments are taken from Google Classroom (GCR).
 - Implemented `__repr__()` to display all employee attributes in a detailed format.
 - Used `print()` to demonstrate the human-readable representation.
 - Used `repr()` to demonstrate the developer-friendly representation.
+
+### Problem 7.3 - Shopping Cart with Shared Tax Configuration
+
+- Created a `Cart` class to manage shopping items and their prices.
+- Used a class attribute `TAX_RATE` to maintain a common GST rate for all carts.
+- Used an instance list to store individual cart items with their names, prices, and quantities.
+- Implemented `add_item()` to add products to the shopping cart.
+- Used `@classmethod` to create a cart directly from an existing list of items.
+- Used `@staticmethod` to format monetary values into currency format.
+- Implemented `@property` methods to calculate subtotal, tax, and final total automatically.
+- Ensured GST calculations use the shared tax configuration.
+
+### Problem 7.4 - Parking Lot Management System
+
+- Created a `ParkingLot` class to manage parking capacity and vehicle records.
+- Used a dictionary to store ticket IDs and vehicle registration numbers.
+- Implemented `park()` to assign unique, increasing ticket IDs.
+- Implemented `leave()` to remove vehicles and calculate parking fees.
+- Set the parking charge to ₹30 per hour using a class attribute.
+- Created `LotFullError` for handling situations when no parking slots are available.
+- Created `InvalidTicketError` for handling invalid ticket IDs.
+- Used the `@property` decorator to calculate available slots as a read-only property.
+- Maintained parking records to ensure accurate slot availability.
