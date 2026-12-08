@@ -54,3 +54,13 @@ BridgeLabz training program. Assignments are taken from Google Classroom (GCR).
 - Created shared test cases to verify that both implementations produce identical outputs.
 - Compared inheritance and composition to understand their flexibility, reusability, and maintainability.
 
+### Problem 8.5 - Insurance Premium Engine with Template Method
+
+- Created an abstract `Policy` class to define a common insurance premium calculation workflow.
+- Implemented the `premium()` method to execute base premium calculation, risk loading, and discount calculation in a fixed sequence.
+- Used abstract methods to allow different insurance products to define their own calculation rules.
+- Implemented `HealthPolicy` with a base premium of 1% of the sum insured.
+- Applied additional charges for customers aged 40 and above and for smokers.
+- Implemented `MotorPolicy` with a base premium of 3% of the Insured Declared Value (IDV).
+- Applied the No Claim Bonus (NCB) percentage as a discount on the motor premium.
+- Tested both policy types and verified their final premium amounts.
