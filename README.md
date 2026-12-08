@@ -32,7 +32,7 @@ BridgeLabz training program. Assignments are taken from Google Classroom (GCR).
 - Overrode `monthly_pay()` in both subclasses to extend the parent's salary calculation.
 - Used `super().monthly_pay()` to reuse parent class logic instead of duplicating it.
 
-### Cooperative Mixins for Hospital Invoice Management
+### Problem 8.3 - Cooperative Mixins for Hospital Invoice Management
 
 - Created reusable `AuditMixin`, `TimestampMixin`, and `SoftDeleteMixin` classes to provide common invoice functionality.
 - Implemented a `Base` class to handle common model initialization and final save operations.
