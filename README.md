@@ -50,3 +50,15 @@ BridgeLabz training program. Assignments are taken from Google Classroom (GCR).
 - Created `InvalidTicketError` for handling invalid ticket IDs.
 - Used the `@property` decorator to calculate available slots as a read-only property.
 - Maintained parking records to ensure accurate slot availability.
+
+### Problem 7.5 - Money Type with Currency-Safe Arithmetic
+
+- Created a custom `Money` class to represent monetary values with currency information.
+- Used Python's `Decimal` type to maintain precision in financial calculations.
+- Implemented operator overloading using `__add__()`, `__sub__()`, and `__mul__()` for arithmetic operations.
+- Added currency validation to prevent arithmetic between different currencies.
+- Created a custom `CurrencyMismatchError` exception.
+- Implemented `__eq__()` and `__lt__()` to support equality checks and sorting.
+- Used `__hash__()` to make Money objects usable in sets and dictionary keys.
+- Implemented `__repr__()` to provide detailed object representations.
+- Enforced immutability to prevent monetary values and currencies from being modified after object creation.
