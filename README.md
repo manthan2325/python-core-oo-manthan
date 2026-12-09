@@ -53,3 +53,12 @@ python t10-p03-Validated-Line-Items/src/Order_Validation/order.py
 ```bash
 python t10-p04-Application-Configuration/src/Application_Config/config.py
 ```
+
+### Problem 10.5 - Event-Sourced Account with Typed Events
+
+- Created frozen, slotted, keyword-only deposit and withdrawal events.
+- Used a registry to deserialize typed events and replayed one account's events to derive its balance.
+
+```bash
+python t10-p05-Event-Sourced-Account/src/Account_Events/account_events.py
+```
