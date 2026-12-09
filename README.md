@@ -7,25 +7,13 @@ BridgeLabz training program. Assignments are taken from Google Classroom (GCR).
 - `main` : this README with daily task updates
 - `feature/*`: topic-wise branches containing the solutions
 
-## Daily Task Update
+## Task Update
 
-### Day 02 - 28 Nov 2026
-**What I have done**
-- Completed the Topic 1 Questions
-- Python Syntax, Dynamic Typing and Type Hints are all Completed.
+### Problem 9.6 - Immutable Product Catalog Using Dataclass
 
-**What I will do**
-- Start working on List, Tuple, Dict and Set
-
-**Issues faced**
-- I was facing issue in intermediatory and Hard Problems.
-
-### Day 01 - 27 Nov 2026
-**What I have done**
-- Revised the Python concepts For-Loop, While-Loop Conditional Statements and other syntax.
-
-**What I will do**
-- Start working on Problem set provided.
-
-**Issues faced**
-- I was mainly getting confused with syntax for python code.
+- Created a `Product` class using Python's `@dataclass` decorator.
+- Used `frozen=True` to make product objects immutable.
+- Stored product details: SKU, name, and price.
+- Sorted products by price using Python's `sorted()` function and a lambda expression.
+- Verified that modifying a frozen product attribute raises `FrozenInstanceError`.
+- Wrote pytest test cases to validate sorting and immutability.
