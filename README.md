@@ -7,25 +7,17 @@ BridgeLabz training program. Assignments are taken from Google Classroom (GCR).
 - `main` : this README with daily task updates
 - `feature/*`: topic-wise branches containing the solutions
 
-## Daily Task Update
+## Setup
 
-### Day 02 - 28 Nov 2026
-**What I have done**
-- Completed the Topic 1 Questions
-- Python Syntax, Dynamic Typing and Type Hints are all Completed.
+Use Python 3.11 or newer. Install pytest with `python -m pip install pytest`.
 
-**What I will do**
-- Start working on List, Tuple, Dict and Set
+## Task Update
 
-**Issues faced**
-- I was facing issue in intermediatory and Hard Problems.
+### Problem 12.1 - Table-Driven Tests for a Coupon Engine
 
-### Day 01 - 27 Nov 2026
-**What I have done**
-- Revised the Python concepts For-Loop, While-Loop Conditional Statements and other syntax.
+- Applied percentage and fixed-value coupon discounts and rejected invalid codes.
+- Used parametrized tests for discounts and `pytest.raises()` for an invalid code.
 
-**What I will do**
-- Start working on Problem set provided.
-
-**Issues faced**
-- I was mainly getting confused with syntax for python code.
+```bash
+python -m pytest -q t12-p01-Coupon-Engine/src/Coupon_Engine/test_coupon.py
+```
