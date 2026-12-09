@@ -21,3 +21,12 @@ Use Python 3.11 or newer. The examples use the standard library.
 ```bash
 python t11-p01-ATM-Withdrawal/src/ATM_Withdrawal/atm.py
 ```
+
+### Problem 11.2 - Safe CSV Upload Processing with Clean-up
+
+- Processed valid payment rows and reported invalid rows with their CSV line numbers.
+- Used a context manager to close the file and `finally` to remove the upload lock.
+
+```bash
+python t11-p02-Safe-CSV-Upload/src/CSV_Upload/csv_upload.py
+```
