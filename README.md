@@ -48,3 +48,12 @@ python t11-p03-API-Error-Responses/src/API_Errors/api_errors.py
 ```bash
 python t11-p04-Bulk-Customer-Import/src/Customer_Import/customer_import.py
 ```
+
+### Problem 11.5 - Order Fulfillment with Rollback of Completed Steps
+
+- Ran fulfillment actions in order and compensated completed steps in reverse after a failure.
+- Recorded action and compensation results and continued rollback after compensation errors.
+
+```bash
+python t11-p05-Order-Fulfillment-Rollback/src/Order_Fulfillment/saga.py
+```
