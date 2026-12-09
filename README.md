@@ -7,25 +7,15 @@ BridgeLabz training program. Assignments are taken from Google Classroom (GCR).
 - `main` : this README with daily task updates
 - `feature/*`: topic-wise branches containing the solutions
 
-## Daily Task Update
+## Task Update
 
-### Day 02 - 28 Nov 2026
-**What I have done**
-- Completed the Topic 1 Questions
-- Python Syntax, Dynamic Typing and Type Hints are all Completed.
+### Problem 9.1 - Flooring Cost Estimator for Mixed Room Shapes
 
-**What I will do**
-- Start working on List, Tuple, Dict and Set
-
-**Issues faced**
-- I was facing issue in intermediatory and Hard Problems.
-
-### Day 01 - 27 Nov 2026
-**What I have done**
-- Revised the Python concepts For-Loop, While-Loop Conditional Statements and other syntax.
-
-**What I will do**
-- Start working on Problem set provided.
-
-**Issues faced**
-- I was mainly getting confused with syntax for python code.
+- Created a parent `Shape` class with a common `area()` method.
+- Implemented `Rectangle`, `Circle`, and `Triangle` subclasses with their respective area calculations.
+- Used method overriding to provide shape-specific area implementations.
+- Developed an `estimate_cost()` function to calculate flooring expenses for a collection of different shapes.
+- Used polymorphism to calculate areas without checking individual object types.
+- Calculated individual areas, combined area, and total flooring cost based on the given rate per square metre.
+- Used rounding to display area and cost values to two decimal places.
+- Verified the output using a mixture of rectangular, circular, and triangular shapes.
