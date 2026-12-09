@@ -7,9 +7,13 @@ BridgeLabz training program. Assignments are taken from Google Classroom (GCR).
 - `main` : this README with daily task updates
 - `feature/*`: topic-wise branches containing the solutions
 
+## Setup
+
+Use Python 3.11 or newer. Install pytest with `python -m pip install pytest`.
+
 ## Task Update
 
-### Problem 9.6 - Immutable Product Catalog Using Dataclass
+### Problem 10.1 - Retail Product Catalog Records
 
 - Created a `Product` class using Python's `@dataclass` decorator.
 - Used `frozen=True` to make product objects immutable.
@@ -17,3 +21,8 @@ BridgeLabz training program. Assignments are taken from Google Classroom (GCR).
 - Sorted products by price using Python's `sorted()` function and a lambda expression.
 - Verified that modifying a frozen product attribute raises `FrozenInstanceError`.
 - Wrote pytest test cases to validate sorting and immutability.
+
+```bash
+python t10-p01-Retail-Product-Catalog/src/Product_Catalog/main.py
+python -m pytest -q t10-p01-Retail-Product-Catalog
+```
