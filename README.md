@@ -30,3 +30,12 @@ python t11-p01-ATM-Withdrawal/src/ATM_Withdrawal/atm.py
 ```bash
 python t11-p02-Safe-CSV-Upload/src/CSV_Upload/csv_upload.py
 ```
+
+### Problem 11.3 - Consistent API Error Responses
+
+- Mapped application exceptions to a shared response format and used a generic message for internal errors.
+- Chained gateway timeouts to `ServiceUnavailable` and logged the original cause separately from the response body.
+
+```bash
+python t11-p03-API-Error-Responses/src/API_Errors/api_errors.py
+```
