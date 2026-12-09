@@ -35,3 +35,12 @@ python -m pytest -q t10-p01-Retail-Product-Catalog
 ```bash
 python t10-p02-Patient-Record/src/Patient_Record/patient.py
 ```
+
+### Problem 10.3 - Order with Validated Line Items
+
+- Validated line-item quantities and prices in `__post_init__`.
+- Calculated the order total from the current line items with `Order.total`.
+
+```bash
+python t10-p03-Validated-Line-Items/src/Order_Validation/order.py
+```
