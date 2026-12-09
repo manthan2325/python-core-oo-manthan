@@ -7,25 +7,17 @@ BridgeLabz training program. Assignments are taken from Google Classroom (GCR).
 - `main` : this README with daily task updates
 - `feature/*`: topic-wise branches containing the solutions
 
-## Daily Task Update
+## Setup
 
-### Day 02 - 28 Nov 2026
-**What I have done**
-- Completed the Topic 1 Questions
-- Python Syntax, Dynamic Typing and Type Hints are all Completed.
+Use Python 3.11 or newer. The examples use the standard library.
 
-**What I will do**
-- Start working on List, Tuple, Dict and Set
+## Task Update
 
-**Issues faced**
-- I was facing issue in intermediatory and Hard Problems.
+### Problem 11.1 - ATM Withdrawal Flow
 
-### Day 01 - 27 Nov 2026
-**What I have done**
-- Revised the Python concepts For-Loop, While-Loop Conditional Statements and other syntax.
+- Used `try`, `except`, and `else` to validate the requested amount.
+- Returned a message for successful withdrawals, invalid amounts, and insufficient funds.
 
-**What I will do**
-- Start working on Problem set provided.
-
-**Issues faced**
-- I was mainly getting confused with syntax for python code.
+```bash
+python t11-p01-ATM-Withdrawal/src/ATM_Withdrawal/atm.py
+```
