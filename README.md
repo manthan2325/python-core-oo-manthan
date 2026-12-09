@@ -39,3 +39,12 @@ python t11-p02-Safe-CSV-Upload/src/CSV_Upload/csv_upload.py
 ```bash
 python t11-p03-API-Error-Responses/src/API_Errors/api_errors.py
 ```
+
+### Problem 11.4 - Bulk Customer Import with ExceptionGroup
+
+- Validated each customer record and collected all validation errors in an `ExceptionGroup`.
+- Reported successful imports and handled `ValueError` and `KeyError` groups with `except*`.
+
+```bash
+python t11-p04-Bulk-Customer-Import/src/Customer_Import/customer_import.py
+```
