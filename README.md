@@ -26,3 +26,12 @@ Use Python 3.11 or newer. Install pytest with `python -m pip install pytest`.
 python t10-p01-Retail-Product-Catalog/src/Product_Catalog/main.py
 python -m pytest -q t10-p01-Retail-Product-Catalog
 ```
+
+### Problem 10.2 - Patient Record with Safe Defaults
+
+- Used a dataclass with an independent allergy list for each patient.
+- Demonstrated that adding an allergy to one patient leaves the other patient's list empty.
+
+```bash
+python t10-p02-Patient-Record/src/Patient_Record/patient.py
+```
