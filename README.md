@@ -21,3 +21,12 @@ Use Python 3.11 or newer. Install pytest with `python -m pip install pytest`.
 ```bash
 python -m pytest -q t12-p01-Coupon-Engine/src/Coupon_Engine/test_coupon.py
 ```
+
+### Problem 12.2 - Fixtures and Temporary Files for a Sales Report
+
+- Grouped sales totals by region and wrote a sorted CSV.
+- Used a `sales_data` fixture and `tmp_path` to verify CSV output in isolated temporary directories.
+
+```bash
+python -m pytest -q t12-p02-Sales-Report/src/Sales_Report/test_sales_report.py
+```
