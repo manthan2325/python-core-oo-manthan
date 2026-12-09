@@ -30,3 +30,12 @@ python -m pytest -q t12-p01-Coupon-Engine/src/Coupon_Engine/test_coupon.py
 ```bash
 python -m pytest -q t12-p02-Sales-Report/src/Sales_Report/test_sales_report.py
 ```
+
+### Problem 12.3 - Testing a Payment Service with a Mocked Gateway
+
+- Injected a gateway and limited payment attempts to three after timeouts.
+- Used `Mock` to verify calls and blocked sockets during payment tests.
+
+```bash
+python -m pytest -q t12-p03-Mocked-Payment-Gateway/src/Payment_Service/test_payment_service.py
+```
