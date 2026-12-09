@@ -44,3 +44,12 @@ python t10-p02-Patient-Record/src/Patient_Record/patient.py
 ```bash
 python t10-p03-Validated-Line-Items/src/Order_Validation/order.py
 ```
+
+### Problem 10.4 - Application Configuration Loader
+
+- Used `Config.from_dict()` to keep recognized fields and log unknown keys.
+- Serialized configuration with `asdict()` and demonstrated changing a copy with `dataclasses.replace()`.
+
+```bash
+python t10-p04-Application-Configuration/src/Application_Config/config.py
+```
