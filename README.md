@@ -16,3 +16,11 @@ Run the demos from the repository root with Bash, Python 3.11 or newer, and acce
 ```bash
 bash t06-p01-Onboarding-Environment/demo.sh
 ```
+
+### Problem 6.2 - Reproducible Build for Deployment
+
+- Froze the exact installed versions, rebuilt them in a second environment, and compared both package lists with `diff`.
+
+```bash
+bash t06-p02-Reproducible-Build/demo.sh
+```
