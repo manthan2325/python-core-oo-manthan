@@ -32,3 +32,11 @@ bash t06-p02-Reproducible-Build/demo.sh
 ```bash
 bash t06-p03-Runtime-and-Dev-Dependencies/demo.sh
 ```
+
+### Problem 6.4 - Resolving a Dependency Conflict
+
+- Reproduced the conflict with two local SDK packages, then upgraded the legacy SDK to a compatible version and verified the result with `pip check`. The constraint narrows the allowed versions after the upgrade.
+
+```bash
+bash t06-p04-Dependency-Conflict/demo.sh
+```
