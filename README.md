@@ -1,31 +1,18 @@
 # Python Programming
 
 Python assignments and practice problems completed as part of the
-BridgeLabz training program. Assignments are taken from Google Classroom (GCR).
+BridgeLabz training program.
 
-## Repository Structure
-- `main` : this README with daily task updates
-- `feature/*`: topic-wise branches containing the solutions
+## Topic 6 - Virtual Environments and pip
 
-## Daily Task Update
+Run the demos from the repository root with Bash, Python 3.11 or newer, and access to PyPI. Each demo creates disposable virtual environments and removes them when it exits.
 
-### Day 02 - 28 Nov 2026
-**What I have done**
-- Completed the Topic 1 Questions
-- Python Syntax, Dynamic Typing and Type Hints are all Completed.
+## Task Update
 
-**What I will do**
-- Start working on List, Tuple, Dict and Set
+### Problem 6.1 - New Developer Onboarding Environment
 
-**Issues faced**
-- I was facing issue in intermediatory and Hard Problems.
+- Created and activated an isolated virtual environment, installed Requests, and verified the interpreter with `sys.prefix`.
 
-### Day 01 - 27 Nov 2026
-**What I have done**
-- Revised the Python concepts For-Loop, While-Loop Conditional Statements and other syntax.
-
-**What I will do**
-- Start working on Problem set provided.
-
-**Issues faced**
-- I was mainly getting confused with syntax for python code.
+```bash
+bash t06-p01-Onboarding-Environment/demo.sh
+```
