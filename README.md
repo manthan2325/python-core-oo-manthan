@@ -24,3 +24,11 @@ bash t06-p01-Onboarding-Environment/demo.sh
 ```bash
 bash t06-p02-Reproducible-Build/demo.sh
 ```
+
+### Problem 6.3 - Separating Runtime and Developer Dependencies
+
+- Declared Requests as a runtime dependency and pytest, Ruff, and mypy in the `dev` extra. Compared clean runtime and development installations.
+
+```bash
+bash t06-p03-Runtime-and-Dev-Dependencies/demo.sh
+```
