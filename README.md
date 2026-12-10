@@ -40,3 +40,27 @@ bash t06-p03-Runtime-and-Dev-Dependencies/demo.sh
 ```bash
 bash t06-p04-Dependency-Conflict/demo.sh
 ```
+
+### Problem 6.5 - Supply-Chain Security Audit and Hash-Locked Install
+
+- Audited a historical pin without installing it, moved to an audited hash-locked dependency, and added a GitHub Actions check for the lock file.
+
+```bash
+python -m venv .venv-audit
+source .venv-audit/bin/activate
+python -m pip install pip-audit pip-tools
+bash t06-p05-Supply-Chain-Audit/demo.sh
+```
+
+Regenerate the lock from the exercise directory when you update the dependency.
+
+```bash
+cd t06-p05-Supply-Chain-Audit
+pip-compile --upgrade --generate-hashes --no-emit-index-url --no-emit-trusted-host -o requirements.lock requirements.in
+```
+
+The exercise includes a GitHub Actions workflow template. To enable it, place
+`t06-p05-Supply-Chain-Audit/topic-06-dependency-audit.yml` under
+`.github/workflows/` using a GitHub account or token with workflow write access.
+The workflow fails if the audit reports a vulnerability or hash verification
+fails.
